@@ -1,0 +1,151 @@
+
+
+/* 1. Global CSS */
+* {
+font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+
+}
+
+body {
+
+}
+
+a {
+
+}
+
+/* 2. Navigation Bar */
+.navbar {
+
+}
+
+.logo {
+
+}
+
+.nav-links {
+
+}
+
+.nav-links a {
+
+}
+
+.nav-links a:hover {
+
+}
+
+/* 3. About Section */
+.about {
+
+}
+
+.about h1 {
+
+}
+
+.about p {
+
+}
+
+/* 4. Project Cards */
+.projects {
+
+}
+
+.project-card {
+
+}
+
+.project-card img {
+
+}
+
+.category-badge {
+
+}
+
+.project-card h2 {
+
+}
+
+.project-card p {
+
+}
+
+.project-card a {
+
+}
+
+.project-card:hover {
+
+}
+
+.project-card a:hover {
+
+}
+
+/* 5. Contact Form */
+.contact {
+
+}
+
+.contact-form {
+
+}
+
+.form-group {
+
+}
+
+.form-group label {
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+}
+
+input[type="submit"] {
+
+}
+
+input[type="submit"]:hover {
+
+}
+
+/* 6. Footer */
+footer {
+
+}
+
+/* 7. Mobile Responsiveness */
+@media (max-width: 768px) {
+
+    .navbar {
+
+    }
+
+    .nav-links {
+
+    }
+
+    .projects {
+
+    }
+
+    .contact-form {
+
+    }
+}
