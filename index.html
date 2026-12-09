@@ -46,9 +46,25 @@
 
         
         <section class="contact" id="contact">
-            <form class="contact-form">
+        <div class="form-group">
+             <form class="contact-form">
+                <label for="name" >Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="Email" >Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select an option</option>
+                    <option value="General">General Inquiry</option>
+                    <option value="project">Project collaboration</option>
+                </select>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required ></textarea>
+                <input type="submit">
+
 
             </form>
+            </div>
         </section>
 
     </main>
