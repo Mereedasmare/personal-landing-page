@@ -1,4 +1,4 @@
-const projects = [
+let projects = [
     {
         title: "Car Marketplace",
         description: "This project is developed to solve the market gap between buyers and sellers in my country.",
@@ -31,11 +31,11 @@ function render(projectList) {
 
         html += `
             <article class="project-card">
-                <img src="${project.imageURL}" alt="${project.title}">
+                ${project.imageURL ? `<img src="${project.imageURL}" alt="${project.title}">` : ""}
                 <span class="category-badge">${project.category}</span>
                 <h2>${project.title}</h2>
                 <p>${project.description}</p>
-                <a href="${project.link}">Visit site</a>
+                ${project.link ? `<a href="${project.link}">Visit site</a>` : ""}
             </article>
         `;
 
@@ -61,3 +61,41 @@ searchBox.addEventListener("input", (e) => {
 
     render(results);
 });
+
+async function loadProjects() {
+    try {
+        const response = await fetch(
+            "https://magnetikworks.github.io/project-data/data/projects.json"
+        );
+
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        const apiProjects = [];
+
+        data.forEach((project) => {
+            apiProjects.push({
+                title: project.projectName,
+                description: project.projectDescription,
+                category: "API Projects",
+                imageURL: "",
+                link: ""
+            });
+        });
+
+        projects = projects.concat(apiProjects);
+
+        console.table(projects);
+
+        render(projects);
+
+    } catch (err) {
+        console.error(err);
+    }
+}
+
+loadProjects();
+
