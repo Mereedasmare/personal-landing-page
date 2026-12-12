@@ -42,3 +42,17 @@ function render(projectList) {
 render(projects);
 
 console.table(projects);
+const searchBox = document.querySelector("#search");
+
+searchBox.addEventListener("input", (e) => {
+
+    const query = e.target.value.toLowerCase();
+
+    const results = projects.filter(p =>
+        p.title.toLowerCase().includes(query)
+    );
+
+    console.log(results);
+
+    render(results);
+});
