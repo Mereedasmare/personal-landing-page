@@ -15,3 +15,30 @@ const projects = [
     }
 ];
 console.log(projects);
+
+const projectContainer = document.querySelector("#projects");
+
+function render(projectList) {
+
+    let html = "";
+
+    projectList.forEach((project) => {
+
+        html += `
+            <article class="project-card">
+                <img src="${project.imageURL}" alt="${project.title}">
+                <span class="category-badge">${project.category}</span>
+                <h2>${project.title}</h2>
+                <p>${project.description}</p>
+                <a href="${project.link}">Visit site</a>
+            </article>
+        `;
+
+    });
+
+    projectContainer.innerHTML = html;
+}
+
+render(projects);
+
+console.table(projects);
