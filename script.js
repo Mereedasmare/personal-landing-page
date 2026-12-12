@@ -20,6 +20,11 @@ const projectContainer = document.querySelector("#projects");
 
 function render(projectList) {
 
+    if (projectList.length === 0) {
+    projectContainer.textContent = "No projects found.";
+    return;
+}
+
     let html = "";
 
     projectList.forEach((project) => {
